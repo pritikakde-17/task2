@@ -1,0 +1,163 @@
+body {
+  background: #f1f5f9;
+  font-family: system-ui, sans-serif;
+}
+
+.dashboard {
+  padding: 24px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* HEADER */
+.header-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 20px 40px rgba(0,0,0,.08);
+}
+
+.header-card h1 {
+  color: #2563eb;
+  margin-bottom: 6px;
+}
+
+.connect-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #fff7ed;
+  color: #d97706;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+select {
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.refresh-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+
+/* STATS */
+.stats {
+  margin: 24px 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat-card p {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+}
+
+.icon {
+  font-size: 28px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.blue .icon { background: #dbeafe; }
+.pink .icon { background: #fce7f3; }
+.purple .icon { background: #ede9fe; }
+.green .icon { background: #dcfce7; }
+
+/* CHARTS */
+.charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* LINE CHART */
+.line-chart {
+  position: relative;
+  height: 220px;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 20px;
+}
+
+.line {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #3b82f6;
+}
+
+.dot {
+  position: relative;
+  top: 174px;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #3b82f6;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.empty-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* DONUT */
+.donut {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 28px solid #e5e7eb;
+  margin: 30px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+}
+
+.legend {
+  text-align: center;
+  color: #94a3b8;
+}
